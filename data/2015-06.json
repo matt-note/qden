@@ -2,7 +2,7 @@
   {
     "title": "エンジニアの情報収集法まとめ",
     "url": "https://qiita.com/nesheep5/items/e7196ba496e59bb2aa28",
-    "likes_count": 5971,
+    "likes_count": 5970,
     "created_at": "2015-06-01T01:10:02+09:00",
     "updated_at": "2020-10-08T10:44:34+09:00",
     "id": "nesheep5"
@@ -18,7 +18,7 @@
   {
     "title": "もう逃げない。HTMLのviewportをちゃんと理解する",
     "url": "https://qiita.com/ryounagaoka/items/045b2808a5ed43f96607",
-    "likes_count": 3525,
+    "likes_count": 3524,
     "created_at": "2015-06-11T00:20:30+09:00",
     "updated_at": "2022-06-22T17:02:53+09:00",
     "id": "ryounagaoka"
@@ -66,7 +66,7 @@
   {
     "title": "【超おすすめ！！】Atomのパッケージ、テーマ、キーバインディング、設定を紹介してみる（※随時更新）",
     "url": "https://qiita.com/snowsunny/items/f40c3291a580f3215797",
-    "likes_count": 1474,
+    "likes_count": 1473,
     "created_at": "2015-06-29T23:23:08+09:00",
     "updated_at": "2022-06-11T09:35:09+09:00",
     "id": "snowsunny"
@@ -130,7 +130,7 @@
   {
     "title": "新米エンジニア(アプリ・インフラエンジニア問わず)に知っておいてほしいトラブルシューティング入門 実践編",
     "url": "https://qiita.com/keigodasu/items/1aeb32310e3feac231fa",
-    "likes_count": 832,
+    "likes_count": 831,
     "created_at": "2015-06-19T03:36:36+09:00",
     "updated_at": "2017-09-12T15:36:10+09:00",
     "id": "keigodasu"
@@ -186,7 +186,7 @@
   {
     "title": "ぼくのかんがえたさいきょうのElectron ",
     "url": "https://qiita.com/Quramy/items/90d61ff37ca1b95a7f6d",
-    "likes_count": 689,
+    "likes_count": 688,
     "created_at": "2015-06-19T03:42:44+09:00",
     "updated_at": "2016-08-16T21:10:28+09:00",
     "id": "Quramy"
@@ -194,7 +194,7 @@
   {
     "title": "JavaScript つい忘れてしまう配列のソート方法",
     "url": "https://qiita.com/PianoScoreJP/items/f0ff7345229871039672",
-    "likes_count": 673,
+    "likes_count": 672,
     "created_at": "2015-06-15T11:12:46+09:00",
     "updated_at": "2015-06-15T15:01:10+09:00",
     "id": "PianoScoreJP"
@@ -218,7 +218,7 @@
   {
     "title": "React.jsではなくRiot.jsを採用した話、運用中サービス『GAMY』でリニューアル",
     "url": "https://qiita.com/narikei/items/1a7fbd7895cfb4220172",
-    "likes_count": 621,
+    "likes_count": 620,
     "created_at": "2015-06-16T11:58:32+09:00",
     "updated_at": "2016-10-13T12:03:28+09:00",
     "id": "narikei"
@@ -282,7 +282,7 @@
   {
     "title": "珍しいCSSプロパティたち",
     "url": "https://qiita.com/rigani/items/7e46ed3040b1b7d50c98",
-    "likes_count": 484,
+    "likes_count": 483,
     "created_at": "2015-06-11T00:21:14+09:00",
     "updated_at": "2018-02-13T13:55:30+09:00",
     "id": "rigani"
@@ -330,7 +330,7 @@
   {
     "title": "いいねと思った Rails メソッド 10",
     "url": "https://qiita.com/pekepek/items/c57d4859e6e1ec8b1ad1",
-    "likes_count": 427,
+    "likes_count": 426,
     "created_at": "2015-06-05T12:46:37+09:00",
     "updated_at": "2015-06-09T06:42:19+09:00",
     "id": "pekepek"
@@ -400,14 +400,6 @@
     "id": "suu_g"
   },
   {
-    "title": "Qiita/Github/Slack/Discord 絵文字一覧",
-    "url": "https://qiita.com/yamadashy/items/ae673f2bae8f1525b6af",
-    "likes_count": 379,
-    "created_at": "2015-06-16T22:26:16+09:00",
-    "updated_at": "2022-01-30T21:07:14+09:00",
-    "id": "yamadashy"
-  },
-  {
     "title": "ニュートン法とは何か？？ニュートン法で解く方程式の近似解",
     "url": "https://qiita.com/PlanetMeron/items/09d7eb204868e1a49f49",
     "likes_count": 378,
@@ -416,9 +408,17 @@
     "id": "PlanetMeron"
   },
   {
+    "title": "Qiita/Github/Slack/Discord 絵文字一覧",
+    "url": "https://qiita.com/yamadashy/items/ae673f2bae8f1525b6af",
+    "likes_count": 378,
+    "created_at": "2015-06-16T22:26:16+09:00",
+    "updated_at": "2022-01-30T21:07:14+09:00",
+    "id": "yamadashy"
+  },
+  {
     "title": "javascriptイディオム集",
     "url": "https://qiita.com/cocottejs/items/cb2623316a0c82b603c4",
-    "likes_count": 372,
+    "likes_count": 371,
     "created_at": "2015-06-16T07:50:53+09:00",
     "updated_at": "2016-02-02T10:39:35+09:00",
     "id": "cocottejs"
