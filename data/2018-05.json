@@ -10,7 +10,7 @@
   {
     "title": "2018年の最先端バックエンドエンジニアに必要なスキルについて考えてみました。",
     "url": "https://qiita.com/poly_soft/items/fb649573c19b7a5c0227",
-    "likes_count": 4986,
+    "likes_count": 4985,
     "created_at": "2018-05-27T19:01:10+09:00",
     "updated_at": "2019-03-11T19:38:49+09:00",
     "id": "poly_soft"
@@ -66,7 +66,7 @@
   {
     "title": "2018年の最先端バックエンドエンジニアになろう",
     "url": "https://qiita.com/rana_kualu/items/19ab559dddbca6674417",
-    "likes_count": 1928,
+    "likes_count": 1927,
     "created_at": "2018-05-22T20:44:08+09:00",
     "updated_at": "2018-11-25T14:16:11+09:00",
     "id": "rana_kualu"
@@ -74,7 +74,7 @@
   {
     "title": "Dockerについてなるべくわかりやすく説明する",
     "url": "https://qiita.com/rawHam/items/80ba13d2d2d56dba411e",
-    "likes_count": 1494,
+    "likes_count": 1493,
     "created_at": "2018-05-12T19:51:25+09:00",
     "updated_at": "2019-09-13T09:56:44+09:00",
     "id": "rawHam"
@@ -250,7 +250,7 @@
   {
     "title": "なぜrailsの本番環境ではUnicorn,Nginxを使うのか? 　~ Rack,Unicorn,Nginxの連携について ~【Ruby On Railsでwebサービス運営】",
     "url": "https://qiita.com/fritz22/items/fcb81753eaf381b4b33c",
-    "likes_count": 703,
+    "likes_count": 702,
     "created_at": "2018-05-13T17:45:13+09:00",
     "updated_at": "2019-11-13T11:26:42+09:00",
     "id": "fritz22"
@@ -258,7 +258,7 @@
   {
     "title": "SSH公開鍵認証で接続するまで",
     "url": "https://qiita.com/kazokmr/items/754169cfa996b24fcbf5",
-    "likes_count": 695,
+    "likes_count": 694,
     "created_at": "2018-05-06T12:00:20+09:00",
     "updated_at": "2021-08-15T21:26:32+09:00",
     "id": "kazokmr"
@@ -290,7 +290,7 @@
   {
     "title": "【GitFeatureFlow】GitFlowをやめて本番リリースが楽になった話",
     "url": "https://qiita.com/koyopro/items/b4569285efc22c6397c6",
-    "likes_count": 623,
+    "likes_count": 622,
     "created_at": "2018-05-13T09:53:45+09:00",
     "updated_at": "2024-09-20T08:10:37+09:00",
     "id": "koyopro"
@@ -362,7 +362,7 @@
   {
     "title": "外部キー制約について",
     "url": "https://qiita.com/SLEAZOIDS/items/d6fb9c2d131c3fdd1387",
-    "likes_count": 540,
+    "likes_count": 539,
     "created_at": "2018-05-12T22:58:19+09:00",
     "updated_at": "2019-06-04T15:42:01+09:00",
     "id": "SLEAZOIDS"
@@ -386,18 +386,10 @@
   {
     "title": "5000人に聞いた、2018年最先端のフロントエンド開発者が使ってるツールはこれだ",
     "url": "https://qiita.com/rana_kualu/items/8dc3f93a7176d9a0f05d",
-    "likes_count": 506,
+    "likes_count": 505,
     "created_at": "2018-05-11T20:17:44+09:00",
     "updated_at": "2019-04-28T09:01:57+09:00",
     "id": "rana_kualu"
-  },
-  {
-    "title": "Promise と async/await の理解度をもう1段階上げる",
-    "url": "https://qiita.com/sotszk/items/f23199e864cba47455ce",
-    "likes_count": 504,
-    "created_at": "2018-05-01T01:52:27+09:00",
-    "updated_at": "2018-05-12T12:16:24+09:00",
-    "id": "sotszk"
   },
   {
     "title": "git を初めて使う時 コミット→プッシュ→マージ　の流れ",
@@ -406,6 +398,14 @@
     "created_at": "2018-05-13T21:59:51+09:00",
     "updated_at": "2025-01-01T16:34:24+09:00",
     "id": "yukiyoshimura"
+  },
+  {
+    "title": "Promise と async/await の理解度をもう1段階上げる",
+    "url": "https://qiita.com/sotszk/items/f23199e864cba47455ce",
+    "likes_count": 503,
+    "created_at": "2018-05-01T01:52:27+09:00",
+    "updated_at": "2018-05-12T12:16:24+09:00",
+    "id": "sotszk"
   },
   {
     "title": "名前、電話番号、メールアドレス、郵便番号等の最適なmaxlengthはいくつか調べてみた",
@@ -442,7 +442,7 @@
   {
     "title": "2018年Vue.jsを使ってる人には知って欲しいオブジェクトと配列の操作のベストプラクティス",
     "url": "https://qiita.com/kahirokunn/items/9ece44e4327946583a00",
-    "likes_count": 467,
+    "likes_count": 466,
     "created_at": "2018-05-22T13:25:41+09:00",
     "updated_at": "2019-11-20T11:57:14+09:00",
     "id": "kahirokunn"
@@ -538,7 +538,7 @@
   {
     "title": "Pythonで例外を投げるときのベストプラクティス",
     "url": "https://qiita.com/hasoya/items/05d4e49d492869875cca",
-    "likes_count": 379,
+    "likes_count": 378,
     "created_at": "2018-05-02T14:17:43+09:00",
     "updated_at": "2018-05-05T11:55:13+09:00",
     "id": "hasoya"
@@ -546,7 +546,7 @@
   {
     "title": "Redux 入門 〜Reduxの基礎を理解する〜",
     "url": "https://qiita.com/soarflat/items/bd319695d156654bbe86",
-    "likes_count": 368,
+    "likes_count": 367,
     "created_at": "2018-05-11T22:03:04+09:00",
     "updated_at": "2023-04-14T21:11:08+09:00",
     "id": "soarflat"
@@ -554,7 +554,7 @@
   {
     "title": "そろそろ知っておきたいHTTP/2の話",
     "url": "https://qiita.com/mogamin3/items/7698ee3336c70a482843",
-    "likes_count": 368,
+    "likes_count": 367,
     "created_at": "2018-05-21T13:32:19+09:00",
     "updated_at": "2018-10-20T14:09:20+09:00",
     "id": "mogamin3"
@@ -626,7 +626,7 @@
   {
     "title": "【sed / awk / grep】文字列の置換・抽出・検索と正規表現 | Linux Cheat Sheet",
     "url": "https://qiita.com/shuntaro_tamura/items/e4e942e7186934fae5e7",
-    "likes_count": 297,
+    "likes_count": 296,
     "created_at": "2018-05-29T23:27:59+09:00",
     "updated_at": "2018-05-30T00:41:15+09:00",
     "id": "shuntaro_tamura"
