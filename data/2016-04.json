@@ -10,7 +10,7 @@
   {
     "title": "Linuxの権限確認と変更(chmod)（超初心者向け）",
     "url": "https://qiita.com/shisama/items/5f4c4fa768642aad9e06",
-    "likes_count": 2780,
+    "likes_count": 2779,
     "created_at": "2016-04-25T02:35:23+09:00",
     "updated_at": "2019-09-16T21:18:04+09:00",
     "id": "shisama"
@@ -18,7 +18,7 @@
   {
     "title": "関数型プログラミングはまず考え方から理解しよう",
     "url": "https://qiita.com/stkdev/items/5c021d4e5d54d56b927c",
-    "likes_count": 2740,
+    "likes_count": 2739,
     "created_at": "2016-04-25T08:01:39+09:00",
     "updated_at": "2016-05-09T02:49:16+09:00",
     "id": "stkdev"
@@ -74,7 +74,7 @@
   {
     "title": "フロントエンドにテストを導入",
     "url": "https://qiita.com/howdy39/items/cdd5b252096f5a2fa438",
-    "likes_count": 1341,
+    "likes_count": 1340,
     "created_at": "2016-04-27T06:04:57+09:00",
     "updated_at": "2016-08-08T07:30:53+09:00",
     "id": "howdy39"
@@ -130,7 +130,7 @@
   {
     "title": "Excelファイルを C# と VB.NET で読み込む \"正しい\" 方法",
     "url": "https://qiita.com/midori44/items/acab9106e6dad9653e73",
-    "likes_count": 982,
+    "likes_count": 981,
     "created_at": "2016-04-11T08:46:25+09:00",
     "updated_at": "2021-09-28T00:34:52+09:00",
     "id": "midori44"
@@ -152,20 +152,20 @@
     "id": "NagaokaKenichi"
   },
   {
-    "title": "gitのremote urlを変更する(レポジトリ移行時)",
-    "url": "https://qiita.com/minoringo/items/917e325892733e0d606e",
-    "likes_count": 823,
-    "created_at": "2016-04-25T14:39:49+09:00",
-    "updated_at": "2020-12-16T00:23:32+09:00",
-    "id": "minoringo"
-  },
-  {
     "title": "【噂】IT業界のウソ・ホント【闇】",
     "url": "https://qiita.com/netetahito/items/a317345b4e059267f879",
     "likes_count": 823,
     "created_at": "2016-04-26T12:21:50+09:00",
     "updated_at": "2019-02-06T11:51:41+09:00",
     "id": "netetahito"
+  },
+  {
+    "title": "gitのremote urlを変更する(レポジトリ移行時)",
+    "url": "https://qiita.com/minoringo/items/917e325892733e0d606e",
+    "likes_count": 822,
+    "created_at": "2016-04-25T14:39:49+09:00",
+    "updated_at": "2020-12-16T00:23:32+09:00",
+    "id": "minoringo"
   },
   {
     "title": "Promiseについて0から勉強してみた",
@@ -178,7 +178,7 @@
   {
     "title": "Dockerのライフサイクルを理解するハンズオン資料",
     "url": "https://qiita.com/zembutsu/items/d146295cfcf69c205c1e",
-    "likes_count": 795,
+    "likes_count": 794,
     "created_at": "2016-04-15T08:21:47+09:00",
     "updated_at": "2016-04-20T22:23:13+09:00",
     "id": "zembutsu"
@@ -194,7 +194,7 @@
   {
     "title": "Linux screenコマンド使い方",
     "url": "https://qiita.com/hnishi/items/3190f2901f88e2594a5f",
-    "likes_count": 715,
+    "likes_count": 714,
     "created_at": "2016-04-06T08:44:32+09:00",
     "updated_at": "2023-01-12T21:01:14+09:00",
     "id": "hnishi"
@@ -224,20 +224,20 @@
     "id": "masahikoofjoyto"
   },
   {
-    "title": "Visual Studio Code チートシート",
-    "url": "https://qiita.com/aoinu/items/681f932ce0b162cd9520",
-    "likes_count": 665,
-    "created_at": "2016-04-28T02:09:37+09:00",
-    "updated_at": "2016-04-28T14:46:52+09:00",
-    "id": "aoinu"
-  },
-  {
     "title": "カフェでトイレに行ってるときに、Macが盗まれそうになるとGet Wildが流れるようにする",
     "url": "https://qiita.com/sion_cojp/items/276d0135216b88e5314b",
     "likes_count": 664,
     "created_at": "2016-04-04T00:07:28+09:00",
     "updated_at": "2016-04-05T17:57:20+09:00",
     "id": "sion_cojp"
+  },
+  {
+    "title": "Visual Studio Code チートシート",
+    "url": "https://qiita.com/aoinu/items/681f932ce0b162cd9520",
+    "likes_count": 664,
+    "created_at": "2016-04-28T02:09:37+09:00",
+    "updated_at": "2016-04-28T14:46:52+09:00",
+    "id": "aoinu"
   },
   {
     "title": "中級以上のAndroid開発者がAndroidらしい開発のために見たほうが良いURL一覧",
@@ -274,7 +274,7 @@
   {
     "title": "SSL/TLS（SSL3.0～TLS1.2）のハンドシェイクを復習する",
     "url": "https://qiita.com/n-i-e/items/41673fd16d7bd1189a29",
-    "likes_count": 582,
+    "likes_count": 583,
     "created_at": "2016-04-12T00:17:03+09:00",
     "updated_at": "2024-11-22T22:59:13+09:00",
     "id": "n-i-e"
@@ -570,7 +570,7 @@
   {
     "title": "SQLでグループごとにある最大値の行を取得する",
     "url": "https://qiita.com/nogitsune413/items/f413268d01b4ea2394b1",
-    "likes_count": 332,
+    "likes_count": 331,
     "created_at": "2016-04-03T14:18:11+09:00",
     "updated_at": "2024-11-04T08:16:22+09:00",
     "id": "nogitsune413"

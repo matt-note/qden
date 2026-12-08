@@ -2,7 +2,7 @@
   {
     "title": "新人プログラマに正月休み中を使って読んでみてほしい技術書をセレクトしてみた。",
     "url": "https://qiita.com/hirokidaichi/items/d30714f0698dcff1200f",
-    "likes_count": 3153,
+    "likes_count": 3152,
     "created_at": "2014-12-18T21:49:50+09:00",
     "updated_at": "2018-02-20T09:54:50+09:00",
     "id": "hirokidaichi"
@@ -10,7 +10,7 @@
   {
     "title": "jq コマンドを使う日常のご紹介",
     "url": "https://qiita.com/takeshinoda@github/items/2dec7a72930ec1f658af",
-    "likes_count": 2625,
+    "likes_count": 2624,
     "created_at": "2014-12-17T02:26:16+09:00",
     "updated_at": "2019-06-08T10:42:54+09:00",
     "id": "takeshinoda@github"
@@ -34,7 +34,7 @@
   {
     "title": "homebrewとは何者か。仕組みについて調べてみた",
     "url": "https://qiita.com/omega999/items/6f65217b81ad3fffe7e6",
-    "likes_count": 1748,
+    "likes_count": 1747,
     "created_at": "2014-12-04T20:41:15+09:00",
     "updated_at": "2014-12-04T20:41:15+09:00",
     "id": "omega999"
@@ -66,7 +66,7 @@
   {
     "title": "テスト環境で使えるクレジットカード番号",
     "url": "https://qiita.com/mimoe/items/8f5d9ce46b72b7fecff5",
-    "likes_count": 1391,
+    "likes_count": 1390,
     "created_at": "2014-12-10T11:27:03+09:00",
     "updated_at": "2014-12-10T11:27:03+09:00",
     "id": "mimoe"
@@ -98,7 +98,7 @@
   {
     "title": "マイクロソフトはどうやってBingをFPGAで実装したか",
     "url": "https://qiita.com/kazunori279/items/6f517648e8a408254a50",
-    "likes_count": 1208,
+    "likes_count": 1207,
     "created_at": "2014-12-08T10:44:08+09:00",
     "updated_at": "2015-01-22T16:01:02+09:00",
     "id": "kazunori279"
@@ -258,7 +258,7 @@
   {
     "title": "[翻訳] android best practice",
     "url": "https://qiita.com/kgmyshin/items/a2358d54ffb3c5435d11",
-    "likes_count": 610,
+    "likes_count": 609,
     "created_at": "2014-12-11T09:53:51+09:00",
     "updated_at": "2017-05-07T18:38:58+09:00",
     "id": "kgmyshin"
@@ -266,7 +266,7 @@
   {
     "title": "zshの外部プラグインまとめ",
     "url": "https://qiita.com/mollifier/items/1220c0eeaa93e82f8afc",
-    "likes_count": 608,
+    "likes_count": 607,
     "created_at": "2014-12-25T00:15:28+09:00",
     "updated_at": "2015-03-10T00:02:36+09:00",
     "id": "mollifier"
@@ -290,7 +290,7 @@
   {
     "title": "Rubyの凄く面白い特徴をRailsのコードを例に解説",
     "url": "https://qiita.com/shinya_131/items/901b9c70642b1e1f9227",
-    "likes_count": 600,
+    "likes_count": 599,
     "created_at": "2014-12-06T23:47:56+09:00",
     "updated_at": "2014-12-08T22:52:17+09:00",
     "id": "shinya_131"
@@ -330,7 +330,7 @@
   {
     "title": "iPhone(実機)の通信ログ(パケットのキャプチャ)を簡単に取得する方法",
     "url": "https://qiita.com/shirochan/items/cdb244b12cf5d08d4766",
-    "likes_count": 549,
+    "likes_count": 548,
     "created_at": "2014-12-10T14:07:44+09:00",
     "updated_at": "2024-09-02T12:19:38+09:00",
     "id": "shirochan"
@@ -496,14 +496,6 @@
     "id": "hiroyasu55"
   },
   {
-    "title": "Webスクレイピングの法律周りの話をしよう！",
-    "url": "https://qiita.com/nezuq/items/3cc9772118ad112c18dc",
-    "likes_count": 416,
-    "created_at": "2014-12-03T23:55:41+09:00",
-    "updated_at": "2020-09-09T07:37:42+09:00",
-    "id": "nezuq"
-  },
-  {
     "title": "Webサイトのディレクトリ構造とその命名規則に悩む",
     "url": "https://qiita.com/y_hokkey/items/871c23c24d31021d7c40",
     "likes_count": 416,
@@ -518,6 +510,14 @@
     "created_at": "2014-12-23T23:12:29+09:00",
     "updated_at": "2019-12-05T14:13:35+09:00",
     "id": "baban"
+  },
+  {
+    "title": "Webスクレイピングの法律周りの話をしよう！",
+    "url": "https://qiita.com/nezuq/items/3cc9772118ad112c18dc",
+    "likes_count": 415,
+    "created_at": "2014-12-03T23:55:41+09:00",
+    "updated_at": "2020-09-09T07:37:42+09:00",
+    "id": "nezuq"
   },
   {
     "title": "コストを下げろと言われたら~AWSでまずやること~",
@@ -544,9 +544,17 @@
     "id": "pika_shi"
   },
   {
+    "title": "5分で作るPROXYサーバー",
+    "url": "https://qiita.com/pcnikki/items/404329f9ad9cb6e235d4",
+    "likes_count": 396,
+    "created_at": "2014-12-06T00:48:09+09:00",
+    "updated_at": "2015-10-16T11:01:46+09:00",
+    "id": "pcnikki"
+  },
+  {
     "title": "【Rails】RSpecと三種の神器でらくちんWeb APIテスト",
     "url": "https://qiita.com/izumin5210/items/de614b5b5b2c44486e87",
-    "likes_count": 397,
+    "likes_count": 396,
     "created_at": "2014-12-10T11:37:15+09:00",
     "updated_at": "2015-07-03T17:53:15+09:00",
     "id": "izumin5210"
@@ -554,18 +562,10 @@
   {
     "title": "Linuxbrew のススメ",
     "url": "https://qiita.com/thermes/items/926b478ff6e3758ecfea",
-    "likes_count": 397,
+    "likes_count": 396,
     "created_at": "2014-12-19T08:53:15+09:00",
     "updated_at": "2020-12-21T20:49:31+09:00",
     "id": "thermes"
-  },
-  {
-    "title": "5分で作るPROXYサーバー",
-    "url": "https://qiita.com/pcnikki/items/404329f9ad9cb6e235d4",
-    "likes_count": 396,
-    "created_at": "2014-12-06T00:48:09+09:00",
-    "updated_at": "2015-10-16T11:01:46+09:00",
-    "id": "pcnikki"
   },
   {
     "title": "ErlangとGolangを比較してみる",
@@ -586,7 +586,7 @@
   {
     "title": "適当なC++テンプレート入門",
     "url": "https://qiita.com/hal1437/items/b6deb22a88c76eeaf90c",
-    "likes_count": 391,
+    "likes_count": 390,
     "created_at": "2014-12-27T23:22:37+09:00",
     "updated_at": "2014-12-27T23:22:37+09:00",
     "id": "hal1437"
@@ -722,7 +722,7 @@
   {
     "title": "use-packageで可読性の高いinit.elを書く",
     "url": "https://qiita.com/kai2nenobu/items/5dfae3767514584f5220",
-    "likes_count": 281,
+    "likes_count": 280,
     "created_at": "2014-12-07T22:06:03+09:00",
     "updated_at": "2016-03-08T22:43:32+09:00",
     "id": "kai2nenobu"
@@ -730,7 +730,7 @@
   {
     "title": "ボタン電池1個で数年持つ無線ドア開閉センサを作る",
     "url": "https://qiita.com/ksasao/items/1a221843894fdb57677b",
-    "likes_count": 280,
+    "likes_count": 279,
     "created_at": "2014-12-05T23:58:47+09:00",
     "updated_at": "2019-11-09T22:42:58+09:00",
     "id": "ksasao"

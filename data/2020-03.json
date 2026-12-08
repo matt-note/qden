@@ -10,7 +10,7 @@
   {
     "title": "JavaScript: 通常の関数とアロー関数の違いは「書き方だけ」ではない。異なる性質が10個ほどある。",
     "url": "https://qiita.com/suin/items/a44825d253d023e31e4d",
-    "likes_count": 2226,
+    "likes_count": 2225,
     "created_at": "2020-03-22T13:48:23+09:00",
     "updated_at": "2022-05-24T09:47:43+09:00",
     "id": "suin"
@@ -18,7 +18,7 @@
   {
     "title": "Mac を買ったら必ずやっておきたい初期設定",
     "url": "https://qiita.com/ucan-lab/items/c1a12c20c878d6fb1e21",
-    "likes_count": 2123,
+    "likes_count": 2122,
     "created_at": "2020-03-08T23:46:21+09:00",
     "updated_at": "2022-07-14T11:21:33+09:00",
     "id": "ucan-lab"
@@ -34,7 +34,7 @@
   {
     "title": "4歳娘「パパ、具体的な名前をつけないで？」",
     "url": "https://qiita.com/Yametaro/items/bcd3166e5d2ad696a89e",
-    "likes_count": 1899,
+    "likes_count": 1898,
     "created_at": "2020-03-19T00:02:21+09:00",
     "updated_at": "2022-09-14T13:58:01+09:00",
     "id": "Yametaro"
@@ -42,7 +42,7 @@
   {
     "title": "IT系の会社に入った新入社員の皆さんへのアドバイスを、ひとつだけ",
     "url": "https://qiita.com/ishida330/items/149d93b9690eb61d0e05",
-    "likes_count": 1696,
+    "likes_count": 1697,
     "created_at": "2020-03-30T15:36:59+09:00",
     "updated_at": "2021-02-11T11:31:12+09:00",
     "id": "ishida330"
@@ -74,7 +74,7 @@
   {
     "title": "DockerのDの字も分からない状態を抜け出すためにやって良かったことをまとめてみる",
     "url": "https://qiita.com/a-pompom/items/bf568322b190d0e283b6",
-    "likes_count": 1174,
+    "likes_count": 1173,
     "created_at": "2020-03-16T06:50:38+09:00",
     "updated_at": "2020-03-16T06:50:38+09:00",
     "id": "a-pompom"
@@ -138,7 +138,7 @@
   {
     "title": "【C#】わかった\"つもり\"になれる「ラムダ式」解説",
     "url": "https://qiita.com/toRisouP/items/98cc4966d392b7f21c30",
-    "likes_count": 735,
+    "likes_count": 734,
     "created_at": "2020-03-11T01:55:15+09:00",
     "updated_at": "2020-03-12T20:39:47+09:00",
     "id": "toRisouP"
@@ -146,7 +146,7 @@
   {
     "title": "AtCoder 版！マスター・オブ・整数 (素因数分解編)",
     "url": "https://qiita.com/drken/items/a14e9af0ca2d857dad23",
-    "likes_count": 723,
+    "likes_count": 722,
     "created_at": "2020-03-15T14:32:40+09:00",
     "updated_at": "2021-10-16T17:34:17+09:00",
     "id": "drken"
@@ -162,7 +162,7 @@
   {
     "title": "Gitに慣れていない人がよくハマるパターンと対処法まとめ",
     "url": "https://qiita.com/terry_6518/items/44ce2419a78d4121569a",
-    "likes_count": 682,
+    "likes_count": 681,
     "created_at": "2020-03-05T01:23:34+09:00",
     "updated_at": "2026-09-07T21:59:17+09:00",
     "id": "terry_6518"
@@ -170,7 +170,7 @@
   {
     "title": "HTML,CSSでのwebサイト制作の手順とポイント",
     "url": "https://qiita.com/terry_6518/items/3c5862705cf9ff982f7a",
-    "likes_count": 677,
+    "likes_count": 676,
     "created_at": "2020-03-23T13:55:22+09:00",
     "updated_at": "2026-09-07T22:04:06+09:00",
     "id": "terry_6518"
@@ -178,7 +178,7 @@
   {
     "title": "【翻訳】コードは書けないけど、1人で作ったwebサービスを収益化した話",
     "url": "https://qiita.com/__shinji__/items/053380d981fa26c4c092",
-    "likes_count": 663,
+    "likes_count": 662,
     "created_at": "2020-03-02T11:48:13+09:00",
     "updated_at": "2020-03-02T11:49:13+09:00",
     "id": "__shinji__"
@@ -186,18 +186,10 @@
   {
     "title": "N予備校のプログラミング教材編集に約3年携わって得られた知見",
     "url": "https://qiita.com/ryo-a/items/355a667a407a67e4657d",
-    "likes_count": 657,
+    "likes_count": 656,
     "created_at": "2020-03-05T20:45:45+09:00",
     "updated_at": "2021-07-24T20:40:07+09:00",
     "id": "ryo-a"
-  },
-  {
-    "title": "[完全無料で] Microsoft Teams で動く オレオレ bot を 1 時間で作る",
-    "url": "https://qiita.com/chomado/items/6bda10abde0551f25723",
-    "likes_count": 631,
-    "created_at": "2020-03-25T06:23:32+09:00",
-    "updated_at": "2021-12-08T18:20:33+09:00",
-    "id": "chomado"
   },
   {
     "title": "Next.js 9.3新API getStaticProps と getStaticPaths と getServerSideProps の概要解説",
@@ -206,6 +198,14 @@
     "created_at": "2020-03-08T11:00:43+09:00",
     "updated_at": "2021-02-04T14:39:33+09:00",
     "id": "matamatanot"
+  },
+  {
+    "title": "[完全無料で] Microsoft Teams で動く オレオレ bot を 1 時間で作る",
+    "url": "https://qiita.com/chomado/items/6bda10abde0551f25723",
+    "likes_count": 630,
+    "created_at": "2020-03-25T06:23:32+09:00",
+    "updated_at": "2021-12-08T18:20:33+09:00",
+    "id": "chomado"
   },
   {
     "title": "利益を上げている個人開発者とその代表的アプリのまとめ",
@@ -234,7 +234,7 @@
   {
     "title": "製造現場向けの自動化ツールをPythonで作る時に留意すること",
     "url": "https://qiita.com/banquet_kuma/items/ab30e69b999c2f451de3",
-    "likes_count": 586,
+    "likes_count": 585,
     "created_at": "2020-03-20T22:48:55+09:00",
     "updated_at": "2024-11-29T13:39:36+09:00",
     "id": "banquet_kuma"
@@ -258,7 +258,7 @@
   {
     "title": "VSCode Remote Containerが良い",
     "url": "https://qiita.com/d0ne1s/items/d2649801c6f804019db7",
-    "likes_count": 529,
+    "likes_count": 528,
     "created_at": "2020-03-22T13:28:29+09:00",
     "updated_at": "2020-12-19T15:51:51+09:00",
     "id": "d0ne1s"
@@ -266,7 +266,7 @@
   {
     "title": "2020年はsystemd-homedの登場でLinuxのユーザー管理が大きく変わるぞ",
     "url": "https://qiita.com/onokatio/items/dbae4afe7fabd2602545",
-    "likes_count": 522,
+    "likes_count": 521,
     "created_at": "2020-03-17T05:23:43+09:00",
     "updated_at": "2020-03-19T18:25:55+09:00",
     "id": "onokatio"
@@ -346,7 +346,7 @@
   {
     "title": "ついにAdamを超えた！最新の最適化アルゴリズム「RAdam」解説",
     "url": "https://qiita.com/omiita/items/d24568a835da6911b01e",
-    "likes_count": 397,
+    "likes_count": 396,
     "created_at": "2020-03-03T07:04:14+09:00",
     "updated_at": "2020-08-12T20:05:09+09:00",
     "id": "omiita"
@@ -370,7 +370,7 @@
   {
     "title": "【日本語モデル付き】2020年に自然言語処理をする人にお勧めしたい文ベクトルモデル",
     "url": "https://qiita.com/sonoisa/items/1df94d0a98cd4f209051",
-    "likes_count": 367,
+    "likes_count": 366,
     "created_at": "2020-03-09T23:33:13+09:00",
     "updated_at": "2023-03-20T00:07:38+09:00",
     "id": "sonoisa"
@@ -424,20 +424,20 @@
     "id": "Shinya-Yamaguchi"
   },
   {
-    "title": "Gitでよく使うコマンド一覧",
-    "url": "https://qiita.com/uhooi/items/c26c7c1beb5b36e7418e",
-    "likes_count": 340,
-    "created_at": "2020-03-12T11:45:15+09:00",
-    "updated_at": "2026-08-03T12:16:07+09:00",
-    "id": "uhooi"
-  },
-  {
     "title": "vimで高速コーディングする方法",
     "url": "https://qiita.com/gorilla0513/items/d1b826137aa35890f4df",
     "likes_count": 340,
     "created_at": "2020-03-12T21:11:15+09:00",
     "updated_at": "2020-03-30T10:08:01+09:00",
     "id": "gorilla0513"
+  },
+  {
+    "title": "Gitでよく使うコマンド一覧",
+    "url": "https://qiita.com/uhooi/items/c26c7c1beb5b36e7418e",
+    "likes_count": 339,
+    "created_at": "2020-03-12T11:45:15+09:00",
+    "updated_at": "2026-08-03T12:16:07+09:00",
+    "id": "uhooi"
   },
   {
     "title": "AWS Amplify　はじめてみる編",
@@ -450,7 +450,7 @@
   {
     "title": "ノーコード・ローコードのあれこれ",
     "url": "https://qiita.com/kento_gm/items/34c46a9bc6b3017c9345",
-    "likes_count": 331,
+    "likes_count": 330,
     "created_at": "2020-03-02T13:59:16+09:00",
     "updated_at": "2021-03-05T09:46:03+09:00",
     "id": "kento_gm"
@@ -466,7 +466,7 @@
   {
     "title": "Visual Studio Code で Remote SSH する。",
     "url": "https://qiita.com/nlog2n2/items/1d1358f6913249f3e186",
-    "likes_count": 325,
+    "likes_count": 324,
     "created_at": "2020-03-02T20:43:22+09:00",
     "updated_at": "2024-04-09T14:21:00+09:00",
     "id": "nlog2n2"
@@ -506,7 +506,7 @@
   {
     "title": "ぼくのかんがえた　\"さいきょう\"の　G検定対策【まとめのまとめ】",
     "url": "https://qiita.com/Ringa_hyj/items/88691e738bb36bc3dabf",
-    "likes_count": 284,
+    "likes_count": 283,
     "created_at": "2020-03-13T22:06:17+09:00",
     "updated_at": "2020-03-14T08:56:37+09:00",
     "id": "Ringa_hyj"
@@ -530,7 +530,7 @@
   {
     "title": "機械学習をゼロから学ぶための勉強法 ",
     "url": "https://qiita.com/crinoid/items/b5992f5eda6f23aa9609",
-    "likes_count": 226,
+    "likes_count": 225,
     "created_at": "2020-03-20T15:03:45+09:00",
     "updated_at": "2023-12-25T22:02:32+09:00",
     "id": "crinoid"

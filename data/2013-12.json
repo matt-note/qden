@@ -2,7 +2,7 @@
   {
     "title": "てめえらのRailsはオブジェクト指向じゃねえ！まずはCallbackクラス、Validatorクラスを活用しろ！",
     "url": "https://qiita.com/joker1007/items/2a03500017766bdb0234",
-    "likes_count": 1245,
+    "likes_count": 1244,
     "created_at": "2013-12-04T14:02:44+09:00",
     "updated_at": "2013-12-05T17:20:02+09:00",
     "id": "joker1007"
@@ -34,7 +34,7 @@
   {
     "title": "Gradle使い方メモ",
     "url": "https://qiita.com/opengl-8080/items/4c1aa85b4737bd362d9e",
-    "likes_count": 905,
+    "likes_count": 904,
     "created_at": "2013-12-07T19:40:52+09:00",
     "updated_at": "2020-10-24T20:05:26+09:00",
     "id": "opengl-8080"
@@ -74,7 +74,7 @@
   {
     "title": "AngularJSのMVWパターンを理解する",
     "url": "https://qiita.com/zoetro/items/a45dbc18bb2b22e944b2",
-    "likes_count": 686,
+    "likes_count": 685,
     "created_at": "2013-12-25T22:21:49+09:00",
     "updated_at": "2014-01-22T23:24:19+09:00",
     "id": "zoetro"
@@ -82,7 +82,7 @@
   {
     "title": "GASでSpreadsheetを操作する自分的ベストプラクティス",
     "url": "https://qiita.com/ryan5500/items/e72eb205fbe006c2eb6f",
-    "likes_count": 684,
+    "likes_count": 683,
     "created_at": "2013-12-07T21:19:23+09:00",
     "updated_at": "2013-12-07T21:27:57+09:00",
     "id": "ryan5500"
@@ -104,20 +104,20 @@
     "id": "Jxck"
   },
   {
-    "title": "AngularJSを使ったWebアプリのアーキテクチャ設計",
-    "url": "https://qiita.com/zoetro/items/46d2a8b57f2645bb5033",
-    "likes_count": 571,
-    "created_at": "2013-12-04T00:37:24+09:00",
-    "updated_at": "2013-12-04T00:37:24+09:00",
-    "id": "zoetro"
-  },
-  {
     "title": "Matrix Factorizationとは",
     "url": "https://qiita.com/ysekky/items/c81ff24da0390a74fc6c",
     "likes_count": 571,
     "created_at": "2013-12-17T18:56:40+09:00",
     "updated_at": "2017-11-19T11:29:54+09:00",
     "id": "ysekky"
+  },
+  {
+    "title": "AngularJSを使ったWebアプリのアーキテクチャ設計",
+    "url": "https://qiita.com/zoetro/items/46d2a8b57f2645bb5033",
+    "likes_count": 570,
+    "created_at": "2013-12-04T00:37:24+09:00",
+    "updated_at": "2013-12-04T00:37:24+09:00",
+    "id": "zoetro"
   },
   {
     "title": "1分で実現できるjavascriptにおけるconsoleまわりの有用なテクニック4つ",
@@ -178,7 +178,7 @@
   {
     "title": "環境によって変わる設定値はdotenvを使うと便利",
     "url": "https://qiita.com/closer/items/f8d8ba00ae86d7051764",
-    "likes_count": 407,
+    "likes_count": 406,
     "created_at": "2013-12-24T17:11:54+09:00",
     "updated_at": "2015-01-05T18:44:03+09:00",
     "id": "closer"
@@ -234,7 +234,7 @@
   {
     "title": "広告と機械学習",
     "url": "https://qiita.com/fukkyy/items/b2d37b4797516d72225a",
-    "likes_count": 340,
+    "likes_count": 339,
     "created_at": "2013-12-22T00:47:25+09:00",
     "updated_at": "2013-12-22T15:48:07+09:00",
     "id": "fukkyy"
@@ -282,7 +282,7 @@
   {
     "title": "pandasメモ",
     "url": "https://qiita.com/airtoxin/items/d66a22c5c7074e23be17",
-    "likes_count": 304,
+    "likes_count": 303,
     "created_at": "2013-12-30T01:29:16+09:00",
     "updated_at": "2014-01-16T19:17:22+09:00",
     "id": "airtoxin"
@@ -314,18 +314,10 @@
   {
     "title": "ある程度Gitを操作できるようになってから当たると良いマニュアル/情報源",
     "url": "https://qiita.com/yaotti/items/5b70c9f9d882f6f10023",
-    "likes_count": 288,
+    "likes_count": 287,
     "created_at": "2013-12-04T23:30:17+09:00",
     "updated_at": "2013-12-04T23:30:17+09:00",
     "id": "yaotti"
-  },
-  {
-    "title": "AngularJSのパフォーマンス改善入門",
-    "url": "https://qiita.com/zoetro/items/5156aef51222e81dd022",
-    "likes_count": 287,
-    "created_at": "2013-12-11T00:22:56+09:00",
-    "updated_at": "2013-12-11T00:22:56+09:00",
-    "id": "zoetro"
   },
   {
     "title": "RSpecの最新の動向・RSpec 3へのアップグレードガイド",
@@ -334,6 +326,14 @@
     "created_at": "2013-12-06T23:40:38+09:00",
     "updated_at": "2015-09-10T06:25:13+09:00",
     "id": "yujinakayama"
+  },
+  {
+    "title": "AngularJSのパフォーマンス改善入門",
+    "url": "https://qiita.com/zoetro/items/5156aef51222e81dd022",
+    "likes_count": 286,
+    "created_at": "2013-12-11T00:22:56+09:00",
+    "updated_at": "2013-12-11T00:22:56+09:00",
+    "id": "zoetro"
   },
   {
     "title": "AngularJS+NodeJS+MongoDB+OAuthでWebサービスを作る",
@@ -354,7 +354,7 @@
   {
     "title": "node.jsをyumでインストールする(centos6.5)",
     "url": "https://qiita.com/you21979@github/items/4efd9fc4363573191b5c",
-    "likes_count": 260,
+    "likes_count": 259,
     "created_at": "2013-12-08T02:06:10+09:00",
     "updated_at": "2016-01-25T14:08:29+09:00",
     "id": "you21979@github"
