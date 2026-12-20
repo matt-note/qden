@@ -18,7 +18,7 @@
   {
     "title": "心理的安全性ガイドライン（あるいは権威勾配に関する一考察）",
     "url": "https://qiita.com/hirokidaichi/items/5d8c4294083d85654a04",
-    "likes_count": 1869,
+    "likes_count": 1868,
     "created_at": "2018-12-11T01:15:06+09:00",
     "updated_at": "2020-12-23T12:52:48+09:00",
     "id": "hirokidaichi"
@@ -122,7 +122,7 @@
   {
     "title": "「実践ドメイン駆動設計」を読んだので、実際にDDDで設計して作ってみた！",
     "url": "https://qiita.com/APPLE4869/items/d210ddc2cb1bfeea9338",
-    "likes_count": 1097,
+    "likes_count": 1096,
     "created_at": "2018-12-17T11:20:33+09:00",
     "updated_at": "2020-01-16T15:47:34+09:00",
     "id": "APPLE4869"
@@ -138,7 +138,7 @@
   {
     "title": "なぜ、組織のつくりとソフトウェアアーキテクチャは似てしまうのか",
     "url": "https://qiita.com/hirokidaichi/items/d12fcce80ee593bcf34d",
-    "likes_count": 1088,
+    "likes_count": 1087,
     "created_at": "2018-12-25T21:17:23+09:00",
     "updated_at": "2021-07-05T14:33:34+09:00",
     "id": "hirokidaichi"
@@ -170,7 +170,7 @@
   {
     "title": "それFFmpegで出来るよ！",
     "url": "https://qiita.com/cha84rakanal/items/e84fe4eb6fbe2ae13fd8",
-    "likes_count": 959,
+    "likes_count": 958,
     "created_at": "2018-12-11T13:44:33+09:00",
     "updated_at": "2024-12-17T21:29:12+09:00",
     "id": "cha84rakanal"
@@ -266,7 +266,7 @@
   {
     "title": "エンジニアにも役に立つ、MBAで学んだ基礎スキル 20選",
     "url": "https://qiita.com/sue738/items/97b602debf680183c4e7",
-    "likes_count": 656,
+    "likes_count": 655,
     "created_at": "2018-12-25T12:24:05+09:00",
     "updated_at": "2018-12-26T01:42:21+09:00",
     "id": "sue738"
@@ -394,7 +394,7 @@
   {
     "title": "fmt.Printfなんかこわくない",
     "url": "https://qiita.com/rock619/items/14eb2b32f189514b5c3c",
-    "likes_count": 466,
+    "likes_count": 465,
     "created_at": "2018-12-07T05:35:39+09:00",
     "updated_at": "2019-05-22T20:39:46+09:00",
     "id": "rock619"
@@ -474,7 +474,7 @@
   {
     "title": "Hugo で静的なサイト・ブログを構築しよう",
     "url": "https://qiita.com/peaceiris/items/ef38cc2a4b5565d0dd7c",
-    "likes_count": 417,
+    "likes_count": 416,
     "created_at": "2018-12-25T03:00:20+09:00",
     "updated_at": "2024-05-11T01:55:29+09:00",
     "id": "peaceiris"
@@ -616,14 +616,6 @@
     "id": "jiny2001"
   },
   {
-    "title": "ドメイン駆動設計を勉強するときのオススメ資料",
-    "url": "https://qiita.com/dora56/items/db8495fac3fbc6cd2569",
-    "likes_count": 349,
-    "created_at": "2018-12-08T23:10:00+09:00",
-    "updated_at": "2019-06-12T16:42:02+09:00",
-    "id": "dora56"
-  },
-  {
     "title": "制御理論としての動的計画法",
     "url": "https://qiita.com/searchlie/items/4158462e5a3efaba9d7b",
     "likes_count": 349,
@@ -638,6 +630,14 @@
     "created_at": "2018-12-05T23:07:55+09:00",
     "updated_at": "2018-12-19T07:03:03+09:00",
     "id": "ossan-engineer"
+  },
+  {
+    "title": "ドメイン駆動設計を勉強するときのオススメ資料",
+    "url": "https://qiita.com/dora56/items/db8495fac3fbc6cd2569",
+    "likes_count": 348,
+    "created_at": "2018-12-08T23:10:00+09:00",
+    "updated_at": "2019-06-12T16:42:02+09:00",
+    "id": "dora56"
   },
   {
     "title": "月数100万アクセスをDB使わず超簡単にさばく",
