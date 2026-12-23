@@ -58,7 +58,7 @@
   {
     "title": "オブジェクト指向と20年戦ってわかったこと",
     "url": "https://qiita.com/shibukawa/items/2698b980933367ad93b4",
-    "likes_count": 1099,
+    "likes_count": 1100,
     "created_at": "2016-05-09T16:01:30+09:00",
     "updated_at": "2021-02-04T07:42:41+09:00",
     "id": "shibukawa"
@@ -320,20 +320,20 @@
     "id": "yumetodo"
   },
   {
-    "title": "プログラムの依存関係とモジュール構成のこと",
-    "url": "https://qiita.com/wm3/items/2c90bfd9e973d368ebd8",
-    "likes_count": 468,
-    "created_at": "2016-05-09T09:20:00+09:00",
-    "updated_at": "2019-09-27T01:43:46+09:00",
-    "id": "wm3"
-  },
-  {
     "title": "Railsのルーティングの種類と要点まとめ",
     "url": "https://qiita.com/seoky0/items/f1491e53450cb347606b",
     "likes_count": 468,
     "created_at": "2016-05-20T18:46:01+09:00",
     "updated_at": "2020-07-27T11:20:56+09:00",
     "id": "seoky0"
+  },
+  {
+    "title": "プログラムの依存関係とモジュール構成のこと",
+    "url": "https://qiita.com/wm3/items/2c90bfd9e973d368ebd8",
+    "likes_count": 467,
+    "created_at": "2016-05-09T09:20:00+09:00",
+    "updated_at": "2019-09-27T01:43:46+09:00",
+    "id": "wm3"
   },
   {
     "title": "TensorFlowで学習したモデルを使ってiOS/Swiftで実行する",
