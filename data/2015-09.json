@@ -168,20 +168,20 @@
     "id": "Ted-HM"
   },
   {
+    "title": "Graphvizとdot言語でグラフを描く方法のまとめ",
+    "url": "https://qiita.com/rubytomato@github/items/51779135bc4b77c8c20d",
+    "likes_count": 940,
+    "created_at": "2015-09-14T19:13:26+09:00",
+    "updated_at": "2019-09-12T22:44:12+09:00",
+    "id": "rubytomato@github"
+  },
+  {
     "title": "MySQLでインデックスを貼る時に読みたいページまとめ(初心者向け）",
     "url": "https://qiita.com/C058/items/1c9c57f634ebf54d99bb",
     "likes_count": 940,
     "created_at": "2015-09-17T19:53:38+09:00",
     "updated_at": "2018-03-16T12:53:39+09:00",
     "id": "C058"
-  },
-  {
-    "title": "Graphvizとdot言語でグラフを描く方法のまとめ",
-    "url": "https://qiita.com/rubytomato@github/items/51779135bc4b77c8c20d",
-    "likes_count": 939,
-    "created_at": "2015-09-14T19:13:26+09:00",
-    "updated_at": "2019-09-12T22:44:12+09:00",
-    "id": "rubytomato@github"
   },
   {
     "title": "RESTful API設計におけるHTTPステータスコードの指針",
@@ -282,7 +282,7 @@
   {
     "title": "【Rails初心者必見！】ひたすら丁寧にデータ取得を説明(find, where)",
     "url": "https://qiita.com/mr-myself/items/cfb936dcf63d2c44d2f5",
-    "likes_count": 506,
+    "likes_count": 505,
     "created_at": "2015-09-03T18:25:00+09:00",
     "updated_at": "2015-09-03T18:25:00+09:00",
     "id": "mr-myself"
@@ -320,14 +320,6 @@
     "id": "zaru"
   },
   {
-    "title": "CSSのメタ言語Sass(SCSS)、LESSの完全入門",
-    "url": "https://qiita.com/ritukiii/items/67b3c50002b48c6186d6",
-    "likes_count": 447,
-    "created_at": "2015-09-24T08:33:53+09:00",
-    "updated_at": "2015-09-24T08:33:53+09:00",
-    "id": "ritukiii"
-  },
-  {
     "title": "Docker ハンズオン - 基本コマンド編",
     "url": "https://qiita.com/hihihiroro/items/6dda871dc2566801a6da",
     "likes_count": 446,
@@ -342,6 +334,14 @@
     "created_at": "2015-09-18T17:48:57+09:00",
     "updated_at": "2015-09-18T17:48:57+09:00",
     "id": "tomoko523"
+  },
+  {
+    "title": "CSSのメタ言語Sass(SCSS)、LESSの完全入門",
+    "url": "https://qiita.com/ritukiii/items/67b3c50002b48c6186d6",
+    "likes_count": 446,
+    "created_at": "2015-09-24T08:33:53+09:00",
+    "updated_at": "2015-09-24T08:33:53+09:00",
+    "id": "ritukiii"
   },
   {
     "title": "Macでローカルサーバを立ち上げる方法",
