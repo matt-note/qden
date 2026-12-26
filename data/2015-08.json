@@ -2,7 +2,7 @@
   {
     "title": "Cookieとセッションをちゃんと理解する",
     "url": "https://qiita.com/hththt/items/07136ad74127999df271",
-    "likes_count": 2753,
+    "likes_count": 2752,
     "created_at": "2015-08-07T19:37:58+09:00",
     "updated_at": "2020-01-20T12:54:29+09:00",
     "id": "hththt"
@@ -42,7 +42,7 @@
   {
     "title": "プログラミングスタイルガイドのスタイルガイド",
     "url": "https://qiita.com/yugui/items/960b0da38a15c4d6917b",
-    "likes_count": 949,
+    "likes_count": 948,
     "created_at": "2015-08-25T23:19:44+09:00",
     "updated_at": "2018-12-15T07:51:52+09:00",
     "id": "yugui"
@@ -186,7 +186,7 @@
   {
     "title": "個人的な良い記事のガイドライン = 2ヶ月前の自分が泣いて喜ぶような記事を書く",
     "url": "https://qiita.com/jnchito/items/5c3eb3640ad57b3edc6c",
-    "likes_count": 468,
+    "likes_count": 467,
     "created_at": "2015-08-26T08:03:39+09:00",
     "updated_at": "2015-09-22T08:47:53+09:00",
     "id": "jnchito"
@@ -210,7 +210,7 @@
   {
     "title": "htmlのid属性とclass属性の命名はハイフンかcamelかsnakeか",
     "url": "https://qiita.com/itagakishintaro/items/168667d5ee4c56b30d52",
-    "likes_count": 453,
+    "likes_count": 452,
     "created_at": "2015-08-11T21:29:56+09:00",
     "updated_at": "2018-05-14T07:21:41+09:00",
     "id": "itagakishintaro"
@@ -258,7 +258,7 @@
   {
     "title": "Real World Electron Development",
     "url": "https://qiita.com/mizchi/items/2bf64eb51d2018fa8a6a",
-    "likes_count": 331,
+    "likes_count": 330,
     "created_at": "2015-08-23T11:28:42+09:00",
     "updated_at": "2015-08-23T12:31:28+09:00",
     "id": "mizchi"
@@ -384,14 +384,6 @@
     "id": "naoya@github"
   },
   {
-    "title": "MySQLの文字コードをutf8mb4に変更",
-    "url": "https://qiita.com/decoch/items/bfa125ae45c16811536a",
-    "likes_count": 258,
-    "created_at": "2015-08-26T19:52:56+09:00",
-    "updated_at": "2016-10-05T13:14:24+09:00",
-    "id": "decoch"
-  },
-  {
     "title": "ConohaにVPSを設置して、SSHログイン、ポート番号変更、rootログイン禁止までを30分で！",
     "url": "https://qiita.com/ongaeshi/items/bb17ebfbd4d22057c8fd",
     "likes_count": 257,
@@ -406,6 +398,14 @@
     "created_at": "2015-08-25T18:11:07+09:00",
     "updated_at": "2021-12-08T13:39:06+09:00",
     "id": "chroju"
+  },
+  {
+    "title": "MySQLの文字コードをutf8mb4に変更",
+    "url": "https://qiita.com/decoch/items/bfa125ae45c16811536a",
+    "likes_count": 257,
+    "created_at": "2015-08-26T19:52:56+09:00",
+    "updated_at": "2016-10-05T13:14:24+09:00",
+    "id": "decoch"
   },
   {
     "title": "【svn】基本コマンド",
